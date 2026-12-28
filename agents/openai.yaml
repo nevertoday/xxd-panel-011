@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-011"
-  short_description: "冥想线诗：把照片提炼成可以慢慢凝视的黑色连续细线和一点点睛色"
+  short_description: "游走黑细线·单点提色法·文艺片片头：把照片提炼成可以慢慢凝视的黑色连续细线和一点点睛色"
   default_prompt: "Use $xxd-panel-011 to turn my photo into Meditative Line Poem artwork."
 
 policy:

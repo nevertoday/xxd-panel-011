@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 011｜Meditative Line Poem: distils a photo into one quiet visual idea drawn in thin, flowing, continuous black line on white or warm paper — lines that pause, breathe, leave gaps, overlap or stay unfinished, keeping a person's pose, an animal's movement, an object's key structure or a landscape's horizon — with one core image and one relationship set small or off-centre in large silent whitespace, black and white with at most one tiny meaningful accent colour taken from the photo, and a very short title with one or two tiny lines of quiet, reflective text that the drawing's lines lead into or run beneath. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-011 or asks for meditative continuous-line drawings, philosophical minimal line art or one-accent-colour line posters from a photo.",
-  "short_description": "冥想线诗：把照片提炼成可以慢慢凝视的黑色连续细线和一点点睛色",
+  "short_description": "游走黑细线·单点提色法·文艺片片头：把照片提炼成可以慢慢凝视的黑色连续细线和一点点睛色",
   "zh-CN": {
-    "name": "冥想线诗",
+    "name": "游走黑细线·单点提色法·文艺片片头",
+    "old_name": "冥想线诗",
+    "open": "满眼实景进了画，全化成了白纸上几根游走的黑细线。整张画只在紧要处留了一点原色。",
+    "points": [
+      {
+        "title": "让单词接住大殿长线",
+        "text": "故宫大殿那张，几条斜线收拢到正门下，夹出大片空白。底边居中是「AXIS」（中轴）、一行小字和红点。它们守在最下方，刚好成了中轴线的落脚点。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "水纹尽头一粒橙点",
+        "text": "水池佛像那张，佛像身边荡出一根黑线，弯弯绕绕伸到最右边，停在一粒橙点上。白纸空得很大，有这一粒点收着，画就有了去处。",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "全画只给一点颜色，就得挑对地方：落在线的尽头，或者一件小东西上。别处都是黑白，这一点再小也最先被看见。画夜里的街也行，满街黑线，只有一扇窗亮着黄灯。",
+    "trick_prompt": "纸白底极简线条画，以细黑线提炼轮廓并大片留白；黑白为主，仅在节点或小物件加极少原图点睛色，配短标题与1到2组极小辅文。",
+    "when": "轮廓利落，或者自带纵深线的照片：城市天际线、对称的古建、水里的雕像。",
     "tagline": "把照片提炼成一根可以慢慢凝视的黑色连续细线，只留一点有意义的颜色。",
     "look": "照片被删繁就简成一个核心意象：人保留姿态和关系，动物保留动作，物件保留最关键的结构，风景只留地平线、走势和距离。画面是白色或温润纸白上纤细流动的黑色连续线，有停顿、疏密和未完成感，可以省略、错位、交叠或延伸。主体常常很小、偏置或悬在大片留白里，留白本身用来表达距离、等待或亲密。整体黑白，只在一个小物件、节点或光点上留一抹从照片里取的点睛色。文字是一个极短标题加一两组极小的哲思短句，可以停在线的尽头，或让某根线成为文字的基线。",
     "traits": [
