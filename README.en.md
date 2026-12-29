@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 011｜Meditative Line Poem
+# XXD Panel 011｜Wandering Lines · Single Accent Colour · Art-House Title
 
 **Distils a photo into one thin, continuous black line worth looking at slowly, with a single meaningful touch of colour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A scene full of real-world detail boils down to a few fine black lines wandering across white paper. Only a single accent colour from the photo stays behind, right where it counts.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090090613073232083"><img src="./assets/examples/sample-03.jpg" alt="Let a word catch the hall&#x27;s long lines"></a><br><strong>Let a word catch the hall's long lines</strong><br>In the Forbidden City hall drawing, angled lines converge beneath the main doorway, framing a wide wedge of blank white paper. Stacked at the bottom centre are “AXIS”, a single line of small text, and a tiny red dot. Anchored right at the foot of the page, they give the central axis a natural place to land.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090090613073232083"><img src="./assets/examples/sample-01.jpg" alt="One orange dot at the ripple&#x27;s end"></a><br><strong>One orange dot at the ripple's end</strong><br>In the pond Buddha drawing, a single black line ripples out beside the statue, winds all the way to the far right, and stops at one orange dot. Most of the white paper is left bare. That single dot of accent colour holds the empty space together and gives the eye somewhere to go.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When a drawing gets only a single accent colour, placement matters. Put it at the end of a line, or on one small object. Because everything else is black and white, your eye jumps straight to that tiny mark first. Try the same thing on a night street: black lines everywhere, and just one window glowing yellow.
+
+Copy this line:
+
+> Minimal line drawing on a paper-white background, using fine black lines to distil key outlines with generous negative space. Mostly black and white, with just a tiny touch of a single accent colour from the original photo at a key point or on a small object, paired with a short title and 1 to 2 blocks of tiny supporting text.
+
+**When to use it:** Photos with crisp outlines or natural leading lines: city skylines, symmetrical old buildings, or statues in water.
+
+**Formerly:** Meditative Line Poem<br>**Keywords:** Core image · Relationship · Continuous black line · Deliberate whitespace · Single accent colour
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 011 prompt.
 
-- **What it looks like:** The photo is pared down to one core image: a person keeps their pose and relationship, an animal its movement, an object its key structure, a landscape only its horizon, direction and distance. The drawing is a thin, flowing, continuous black line on white or warm paper, with pauses, changes of density and a sense of being unfinished; it can leave gaps, shift, overlap or run on. The subject is often small, off-centre or suspended in wide whitespace, and the empty space itself carries distance, waiting or closeness. Everything is black and white except one tiny accent colour from the photo on a small object, a node or a point of light. Text is one very short title with one or two tiny lines of quiet reflection, which may sit at the end of a line or use one of the lines as its baseline.
-- **Keywords:** Core image · Relationship · Continuous black line · Deliberate whitespace · Single accent colour
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

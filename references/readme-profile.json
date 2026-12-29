@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 011｜Meditative Line Poem: distils a photo into one quiet visual idea drawn in thin, flowing, continuous black line on white or warm paper — lines that pause, breathe, leave gaps, overlap or stay unfinished, keeping a person's pose, an animal's movement, an object's key structure or a landscape's horizon — with one core image and one relationship set small or off-centre in large silent whitespace, black and white with at most one tiny meaningful accent colour taken from the photo, and a very short title with one or two tiny lines of quiet, reflective text that the drawing's lines lead into or run beneath. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-011 or asks for meditative continuous-line drawings, philosophical minimal line art or one-accent-colour line posters from a photo.",
+  "skill_description": "XXD Panel 011｜Wandering Lines · Single Accent Colour · Art-House Title: distils a photo into one quiet visual idea drawn in thin, flowing, continuous black line on white or warm paper — lines that pause, breathe, leave gaps, overlap or stay unfinished, keeping a person's pose, an animal's movement, an object's key structure or a landscape's horizon — with one core image and one relationship set small or off-centre in large silent whitespace, black and white with at most one tiny meaningful accent colour taken from the photo, and a very short title with one or two tiny lines of quiet, reflective text that the drawing's lines lead into or run beneath. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-011 or asks for meditative continuous-line drawings, philosophical minimal line art or one-accent-colour line posters from a photo. Formerly Meditative Line Poem.",
   "short_description": "游走黑细线·单点提色法·文艺片片头：把照片提炼成可以慢慢凝视的黑色连续细线和一点点睛色",
   "zh-CN": {
     "name": "游走黑细线·单点提色法·文艺片片头",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Meditative Line Poem",
+    "name": "Wandering Lines · Single Accent Colour · Art-House Title",
+    "old_name": "Meditative Line Poem",
+    "open": "A scene full of real-world detail boils down to a few fine black lines wandering across white paper. Only a single accent colour from the photo stays behind, right where it counts.",
+    "points": [
+      {
+        "title": "Let a word catch the hall's long lines",
+        "text": "In the Forbidden City hall drawing, angled lines converge beneath the main doorway, framing a wide wedge of blank white paper. Stacked at the bottom centre are “AXIS”, a single line of small text, and a tiny red dot. Anchored right at the foot of the page, they give the central axis a natural place to land.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "One orange dot at the ripple's end",
+        "text": "In the pond Buddha drawing, a single black line ripples out beside the statue, winds all the way to the far right, and stops at one orange dot. Most of the white paper is left bare. That single dot of accent colour holds the empty space together and gives the eye somewhere to go.",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "When a drawing gets only a single accent colour, placement matters. Put it at the end of a line, or on one small object. Because everything else is black and white, your eye jumps straight to that tiny mark first. Try the same thing on a night street: black lines everywhere, and just one window glowing yellow.",
+    "trick_prompt": "Minimal line drawing on a paper-white background, using fine black lines to distil key outlines with generous negative space. Mostly black and white, with just a tiny touch of a single accent colour from the original photo at a key point or on a small object, paired with a short title and 1 to 2 blocks of tiny supporting text.",
+    "when": "Photos with crisp outlines or natural leading lines: city skylines, symmetrical old buildings, or statues in water.",
     "tagline": "Distils a photo into one thin, continuous black line worth looking at slowly, with a single meaningful touch of colour.",
     "look": "The photo is pared down to one core image: a person keeps their pose and relationship, an animal its movement, an object its key structure, a landscape only its horizon, direction and distance. The drawing is a thin, flowing, continuous black line on white or warm paper, with pauses, changes of density and a sense of being unfinished; it can leave gaps, shift, overlap or run on. The subject is often small, off-centre or suspended in wide whitespace, and the empty space itself carries distance, waiting or closeness. Everything is black and white except one tiny accent colour from the photo on a small object, a node or a point of light. Text is one very short title with one or two tiny lines of quiet reflection, which may sit at the end of a line or use one of the lines as its baseline.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "瞑想する線の詩",
-    "tagline": "写真を、ゆっくり見つめたくなる黒い細い連続線にまとめ、意味のある色を一点だけ残します。",
+    "name": "たゆたう黒線・1点アクセント・文芸映画のオープニング",
+    "old_name": "瞑想する線の詩",
+    "open": "目の前の実景が、白紙の上をたゆたう数本の細い黒線に変わります。元の写真の色をアクセントとして残したのは、ここぞという1点だけです。",
+    "points": [
+      {
+        "title": "宮殿の線を受け止める単語",
+        "text": "故宮の大殿を描いた1枚では、数本の斜めの線が正門の下へ集まり、あいだに大きな余白をつくっています。下端の中央には「AXIS」（中心軸）、1行の小さな文字、赤い点が縦に並んでいます。いちばん下にまとめて置くことで、中心軸の着地点としてきれいに収まっています。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "波紋の先のオレンジの点",
+        "text": "池の仏像を描いた1枚では、仏像のそばから1本の黒線が波のように伸び、うねりながら右端まで続いて、オレンジ色の1点で止まっています。白い紙に余白がたっぷりある絵ですが、この1点が最後をきゅっとおさめてくれるので、視線の行き先がちゃんと生まれます。",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "絵全体にアクセントカラーを1点だけ置くなら、置き場所が肝心です。線の終端か、ごく小さな物の上を選びます。まわりがすべて白黒なので、どれほど小さくてもいちばん先に目に入ります。夜の街を描くときにも応用できます。街じゅうが黒線ばかりの中、1つの窓だけに黄色い明かりを灯すようなイメージです。",
+    "trick_prompt": "白い紙の背景に描くミニマルな線画。細い黒線で輪郭を抽出し、大きな余白をとる。白黒を主体とし、線の要所やごく小さな物にだけ、元写真から抽出したごく少量のアクセントカラーを加える。短いタイトルと1〜2組の極小の補助文字を添える。",
+    "when": "輪郭がくっきりした写真や、奥行きをつくる線が入った写真。都市のスカイライン、左右対称の古い建築、水の中の像など。",
+    "tagline": "写真を、途切れない1本の細い黒線に凝縮し、意味のある色を1点だけ残した、ゆっくり見つめられる線画です。",
     "look": "写真を一つの核となるイメージまで削ぎ落とします。人物は姿勢と関係、動物は動き、モノはいちばん大事な構造、風景は地平線と流れと距離だけを残します。絵は白や温かみのある紙の白の上に、細く流れる黒い連続線で描き、間や疎密、描きかけの感じがあり、省いたり、ずらしたり、重ねたり、伸ばしたりします。主役は小さく、片寄せて、あるいは大きな余白に浮かべることが多く、余白そのものが距離や待つ時間、親しさを語ります。全体は白黒で、小さなモノや結び目、光の点に一つだけ写真から取った差し色を置きます。文字はごく短いタイトルと、ごく小さな思索的な一言を一、二組だけで、線の終わりに置いたり、線をそのままベースラインにしたりします。",
     "traits": [
-      "核となるイメージ",
-      "関係",
-      "黒い連続線",
-      "意図した余白",
-      "一点の差し色"
+      "核となるモチーフ",
+      "関係性",
+      "途切れない黒線",
+      "意図的な余白",
+      "1点のアクセントカラー"
     ],
     "good": [
       "感情や関係のある写真：背中合わせに座る二人、手をつなぐ老夫婦、子どもを抱く母",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "명상하는 선의 시",
-    "tagline": "사진을 천천히 바라보게 되는 검은 가는 연속선으로 정리하고, 의미 있는 색 하나만 남깁니다.",
+    "name": "흐르는 검은 선 · 포인트 채색 · 예술영화 오프닝",
+    "old_name": "명상하는 선의 시",
+    "open": "눈앞을 가득 채우던 풍경이 그림에서는 흰 종이 위를 흐르는 가느다란 검은 선 몇 줄이 되었어요. 그림 전체에서 꼭 필요한 단 한 곳에만 원래 색을 아주 조금 남겼어요.",
+    "points": [
+      {
+        "title": "자금성 대전의 긴 선을 받아 주는 단어",
+        "text": "자금성 대전 그림에서는 몇 줄의 사선이 정문 아래로 모이며 사이에 넓은 여백을 남겨요. 아래쪽 가운데에는 'AXIS'(중심축)라는 단어와 작은 글씨 한 줄, 빨간 점 하나가 있어요. 이 셋이 맨 아래에서 자리를 잡아 준 덕분에 중심축선이 내려와 닿을 곳이 생겨요.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "물결 끝의 작은 주황색 점",
+        "text": "연못 속 불상 그림에서는 불상 곁에서 검은 선 하나가 물결처럼 번져 나와요. 그 선이 구불구불 오른쪽 끝까지 뻗어 가다가 작은 주황색 점 하나에서 멈춰요. 흰 종이의 여백이 아주 넓은데, 이 점 하나가 끝을 잡아 주니 시선이 머물 곳이 생겨요.",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "그림 전체에 색을 딱 한 점만 쓰는 포인트 채색에서는 자리를 잘 골라야 해요. 선이 끝나는 자리나 작은 물건 하나에 얹어 보세요. 나머지가 전부 흑백이라 아무리 작은 점이라도 가장 먼저 눈에 띄거든요. 밤거리를 그릴 때도 써 볼 수 있어요. 거리 전체를 검은 선으로 두고, 창문 하나에만 노란 불빛을 켜는 식이에요.",
+    "trick_prompt": "흰 종이 배경의 미니멀 선화, 가느다란 검은 선으로 윤곽을 간결하게 추출하고 넓은 여백을 남김. 흑백 위주로 하되 선이 모이거나 끝나는 지점, 작은 물건에만 원본 색을 극소량 남기는 포인트 채색. 짧은 제목과 아주 작은 보조 문구를 1~2곳에 배치.",
+    "when": "윤곽이 깔끔하거나 원근선이 살아 있는 사진에 잘 어울려요. 도시 스카이라인, 대칭을 이루는 옛 건축물, 물속 조각상 같은 사진이에요.",
+    "tagline": "사진을 천천히 바라볼 수 있는 가느다란 검은 연속선 한 줄로 압축하고, 의미 있는 색 한 점만 남깁니다.",
     "look": "사진을 하나의 핵심 이미지로 덜어 냅니다. 사람은 자세와 관계를, 동물은 움직임을, 물건은 가장 중요한 구조를, 풍경은 지평선과 흐름, 거리만 남깁니다. 그림은 흰색이나 따뜻한 종이색 위의 가늘고 흐르는 검은 연속선이며, 멈춤과 밀도 변화, 미완의 느낌이 있고, 생략하거나 어긋나거나 겹치거나 이어 뻗기도 합니다. 주인공은 대개 작거나 한쪽에 치우치거나 넓은 여백에 떠 있고, 여백 자체가 거리, 기다림, 친밀함을 말합니다. 전체는 흑백이고 작은 물건, 매듭, 빛 한 점에만 사진에서 가져온 포인트 색 하나를 둡니다. 글자는 아주 짧은 제목과 아주 작은 사색적인 문장 한두 묶음이며, 선 끝에 머물거나 선 하나를 글줄 삼기도 합니다.",
     "traits": [
-      "핵심 이미지",
+      "핵심 모티프",
       "관계",
       "검은 연속선",
       "의도된 여백",
-      "포인트 색 하나"
+      "포인트 채색"
     ],
     "good": [
       "감정이나 관계가 있는 사진: 등을 맞대고 앉은 두 사람, 손잡은 노부부, 아이를 안은 엄마",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "قصيدة الخط التأملي",
-    "tagline": "يختصر الصورة في خط أسود رفيع متصل يُتأمَّل على مهل، مع لمسة لون واحدة ذات معنى.",
+    "name": "خطوط سوداء منسابة · تلوين جزئي بلمسات لونية · مقدمة فيلم فني",
+    "old_name": "قصيدة الخط التأملي",
+    "open": "يتحول المشهد الواقعي الكامل إلى بضعة خطوط سوداء رفيعة تتجول على ورق أبيض. ولا تبقى من ألوان الأصل سوى لمسة لونية واحدة في الموضع الأهم.",
+    "points": [
+      {
+        "title": "كلمة تتلقى خطوط القاعة الطويلة",
+        "text": "في صورة قاعة المدينة المحرمة، تتقارب عدة خطوط مائلة نحو أسفل البوابة الرئيسية وتحصر بينها فراغاً واسعاً. وفي منتصف الحافة السفلية تظهر كلمة «AXIS» (المحور)، وتحتها سطر من نص صغير ونقطة حمراء. وجود هذه العناصر في الأسفل يمنح خط المحور نقطة يرتكز عليها.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "نقطة برتقالية عند نهاية التموج",
+        "text": "في صورة تمثال بوذا وسط البركة، يخرج خط أسود من جانب التمثال كأنه تموج ماء. يمتد متعرجاً حتى أقصى اليمين، ويتوقف عند نقطة برتقالية صغيرة. الورقة البيضاء حوله واسعة وفارغة، وهذه النقطة وحدها تختم الخط وتمنح الرسم مكاناً ينتهي إليه.",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "إن كان في العمل كله لمسة لونية واحدة، فيجب اختيار مكانها بدقة: عند نهاية خط، أو على غرض صغير. وما دام باقي الرسم بالأبيض والأسود، فهذه النقطة أول ما تقع عليه العين مهما صغرت. وتنجح الحيلة نفسها في رسم شارع ليلي؛ خطوط سوداء تملأ الشارع، ولا تضيء سوى نافذة واحدة بضوء أصفر.",
+    "trick_prompt": "رسم خطي بسيط على خلفية ببياض ورقي، يستخلص الخطوط الخارجية بخطوط سوداء رفيعة وتحيط بها مساحات فارغة واسعة؛ يغلب عليه الأبيض والأسود، ويقتصر التلوين الجزئي بلمسات لونية ضئيلة جداً من الصورة الأصلية على نقطة التقاء خطوط أو نهاية خط، أو على عنصر صغير، مع عنوان قصير ومجموعة أو مجموعتين من نصوص مساعدة متناهية الصغر.",
+    "when": "الصور ذات الخطوط الخارجية الواضحة أو خطوط العمق الطبيعية: أفق مدينة، أو مبنى تاريخي متماثل، أو تمثال في الماء.",
+    "tagline": "يختزل الصورة في خط أسود رفيع متصل يمكن تأمله على مهل، ولا يُبقي سوى لمسة لونية واحدة لها معنى.",
     "look": "تُجرَّد الصورة حتى لا يبقى إلا صورة جوهرية واحدة: الشخص بوضعيته وعلاقته، والحيوان بحركته، والشيء ببنيته الأساسية، والمنظر بخط الأفق والاتجاه والمسافة فقط. الرسم خط أسود رفيع متدفق متصل على ورق أبيض أو مائل إلى الدفء، فيه وقفات وتفاوت في الكثافة وإحساس بعدم الاكتمال، وقد ينقطع أو ينزاح أو يتداخل أو يمتد. يكون العنصر غالباً صغيراً أو جانبياً أو معلّقاً في فراغ واسع، والفراغ نفسه يحمل المسافة أو الانتظار أو القرب. كل شيء بالأسود والأبيض ما عدا لمسة لون صغيرة واحدة من الصورة على شيء صغير أو عقدة أو نقطة ضوء. النص عنوان قصير جداً مع سطر أو سطرين صغيرين من التأمل الهادئ، قد يقف عند نهاية خط أو يتخذ أحد الخطوط سطراً له.",
     "traits": [
-      "صورة جوهرية",
-      "علاقة",
+      "عنصر بصري محوري",
+      "علاقة بصرية",
       "خط أسود متصل",
-      "فراغ مقصود",
-      "لون واحد مميز"
+      "مساحة بيضاء مقصودة",
+      "لمسة لونية واحدة"
     ],
     "good": [
       "صور فيها شعور أو علاقة: شخصان يجلسان ظهراً لظهر، زوجان مسنّان متشابكا الأيدي، أم تحمل طفلها",
